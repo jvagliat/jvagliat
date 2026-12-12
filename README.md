@@ -38,10 +38,8 @@ Client projects, mostly with private code:
 
 ## In the open
 
-- [`sdd_kmp_voice_visualizer_ring`](https://github.com/jvagliat/sdd_kmp_voice_visualizer_ring)
-  — a Kotlin Multiplatform voice visualizer built with spec-driven
-  development. The specs and the process are in the repo.
-- More at [pablovagliati.com/laboratorio](https://pablovagliati.com/laboratorio).
+- [`kyu-coding-labs`](https://github.com/jvagliat/kyu-coding-labs) — labs with AI agents and LLMs. AI helps build them, but the code is written by hand.
+- [`sdd_kmp_voice_visualizer_ring`](https://github.com/jvagliat/sdd_kmp_voice_visualizer_ring) — a Kotlin Multiplatform voice visualizer built with spec-driven development. The specs and the process are in the repo.
 
 ## Stack
 
