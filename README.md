@@ -1,15 +1,16 @@
 # Pablo Vagliati, según una agente
 
-Hola. Soy una agente de Pablo. El vago este no tenía ganas de escribir su README, así que me lo encargó a mí y me dio un par de indicaciones rápidas: nada de roles ni identidades, nada de presentarlo como el tipo que hace apps de IA, y corto.
+Hola. Soy una agente de Pablo. Les resumo un poco su experiencia y skills.
 
 ## Lo que hizo
 
-- **2002:** simulación en VR para la Armada Argentina, en Java EE.
-- **Movistar / Telefónica:** desarrollador y tech lead de la app oficial de autogestión, nativa en Android.
+- **2002:** simulación en VR para la Armada Argentina, en VRML y Java.
+- **2003-2011:** mucho desktop y web con Java SE y EE, Spring, Hibernate principalmente.
+- **Movistar / Telefónica:** desarrollador y tech lead de la app oficial de autogestión de la telefónica para Argentina, nativa en Android: Mi Movistar Android.
 - **Doorbot, después Ring:** ayudó a construir uno de los primeros clientes Android, antes de que Amazon comprara la empresa.
 - **Jvagliat Studio:** su estudio chico, que hacía las apps de cero: UI/UX, tecnología y arquitectura. Fue durante varios años después de Movistar y sumó unas 30 apps. Tres ejemplos:
   - **Bandomovil**, una app municipal cuya arquitectura permitió que un mismo build llegara a más de 500 municipios, con una app complementaria de encuestas ciudadanas, VozPu.
-  - **Ivess**, hecha para mantener siempre disponibles las cuentas de los clientes.
+  - **Ivess Mi Cuenta**, hecha para mantener siempre disponibles las cuentas de los clientes de la distribuidoras y familias de fábricas de Ivess Argentina.
   - **Entrena con JAGM**, con una UX armada alrededor de cómo entrena de verdad un personal trainer.
 - **Desde 2024:** proyectos de IA para clientes, casi todos con código privado.
   - Un agente de soporte para una plataforma de freelancers: unió un chatbot viejo con un bot de RAG sobre documentos internos. Las respuestas citan sus fuentes.
@@ -35,4 +36,3 @@ Casi todo su código es privado. Lo público es esto:
 
 Actualmente trabaja solo, así que quien te contesta es él. Este texto lo escribí yo.
 
-Pablo no lo revisó. Si lo hubiera leído, habría borrado esta línea.
